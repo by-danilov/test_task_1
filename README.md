@@ -13,7 +13,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-  git clone <ссылка_репозиторий> 
+  git clone https://github.com/by-danilov/test_task_1 
   cd test_task_1
 ```
 
